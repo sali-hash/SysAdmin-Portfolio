@@ -1,0 +1,1 @@
+That PowerShell module automates Windows Server administration. It handles promoting a server to a domain controller, configuring remote sessions, managing Active Directory users and OUs, setting up DHCP, logging activity, and deploying shared network drives.
