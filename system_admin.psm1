@@ -102,7 +102,7 @@ function Add-ADOUAndUsers {
             # 4b: Create AD User inside OU
             $sam = $row.SamAccountName
             if (-not (Get-ADUser -Filter "SamAccountName -eq '$sam'" -ErrorAction SilentlyContinue)) {
-                $securePassword = ConvertTo-SecureString "Password123!" -AsPlainText -Force
+                $securePassword = Read-Host "Enter password for $sam" -AsSecureString
                 New-ADUser `
                     -Name "$($row.FirstName) $($row.LastName)" `
                     -GivenName $row.FirstName `
