@@ -296,7 +296,4 @@ Export-ModuleMember -Function `
     Get-TopTenSystemErrors, `
     Register-DiskCleanupTask, `
     Set-MapDriveGPO
-# Comment for Tasks 1-3 
-# Comment for Tasks 4-5 
-# Comment for Tasks 4-5 
-# Comment for Tasks 6-8 
+
