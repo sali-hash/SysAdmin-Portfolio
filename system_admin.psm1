@@ -2,6 +2,13 @@
 # ITWorks System Administration Automation Module
 # File: system_admin.psm1
 # Author: Salar Hashemian Esfahani
+#
+# Project Context:
+# Developed as part of a practical assessment at TAFE SA,
+# based on the ITWorks scenario in a simulated IT environment.
+#
+# Purpose:
+# Automating Windows Server administration tasks using PowerShell.
 # =============================================================================
 
 # TASK 1: Activity Logging Function
